@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About CareerOS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#8c2bee",
+            "background-light": "#f7f6f8",
+            "background-dark": "#191022",
+          },
+          fontFamily: {
+            "display": ["Space Grotesk", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 pb-2 backdrop-blur-sm">
+<div class="flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-white/90">arrow_back</span>
+</div>
+<h1 class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-white">About CareerOS</h1>
+<div class="size-10 shrink-0"></div> <!-- Spacer -->
+</header>
+<main class="flex flex-col gap-12 px-4 py-6">
+<!-- 1. Hero Section -->
+<section>
+<h2 class="text-white tracking-tight text-[32px] font-bold leading-tight text-left pb-3 pt-6">Guiding Your Future.</h2>
+<p class="text-white/80 text-base font-normal leading-normal">Navigating the complexities of career uncertainty with the power of AI.</p>
+</section>
+<!-- 2. The Problem -->
+<section>
+<h3 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3 pt-5">The Problem</h3>
+<p class="text-white/80 text-base font-normal leading-normal pb-6">The modern career landscape is filled with challenges, from market shifts to a lack of clear guidance, leading to widespread career dissatisfaction.</p>
+<div class="rounded-lg bg-white/5 p-6 flex flex-col items-center gap-6">
+<div class="relative flex size-48 items-center justify-center">
+<svg class="size-full -rotate-90" viewbox="0 0 120 120">
+<circle class="text-primary/10" cx="60" cy="60" fill="none" r="54" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary" cx="60" cy="60" fill="none" r="54" stroke="currentColor" stroke-dasharray="339.29" stroke-dashoffset="101.78" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute flex flex-col items-center justify-center">
+<span class="text-4xl font-bold text-white">70%</span>
+<span class="text-sm text-white/60">Dissatisfied</span>
+</div>
+</div>
+<p class="text-center text-sm text-white/70">of professionals question their career choices annually.</p>
+</div>
+</section>
+<!-- 3. The Solution -->
+<section>
+<h3 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3 pt-5">The CareerOS Solution</h3>
+<p class="text-white/80 text-base font-normal leading-normal pb-6">We provide AI-powered insights, personalized roadmaps, and skill analysis to bring clarity and confidence to your career journey.</p>
+<div class="relative">
+<div class="flex snap-x snap-mandatory overflow-x-auto gap-4 pb-4 -mx-4 px-4">
+<div class="snap-center shrink-0 w-[80%] rounded-lg overflow-hidden bg-primary/10">
+<img alt="A screenshot of the CareerOS dashboard showing user progress and recommended actions." class="w-full object-cover" data-alt="A screenshot of the CareerOS dashboard showing user progress and recommended actions." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbtBo1SnVh8jzdkjPl2W83N7XwAbAgjCb7CEK1jycGdK9ugLeINYN0RlDSFHcYmhbeQKuSOnS_Cw9w-_SK0VI0GHrXr5hlC0CqnILRx633R8FfUD9PYghEFUfvqJ6zeU_pY7u4gDm6f0q_aLAcd3sgu6fc8utc_RTtV8vyfnLNcoL51TrVu7fJP6tSnucJoVS8kpMQkMjP7XO_6FCyWmQpbnFCL5DIlCjH7katwZ3DjQSiAKHh5LqLngjlDZQ30JPyo73bmV_mdlv3"/>
+</div>
+<div class="snap-center shrink-0 w-[80%] rounded-lg overflow-hidden bg-primary/10">
+<img alt="A screenshot of the CareerOS skills analysis interface with various skill metrics displayed." class="w-full object-cover" data-alt="A screenshot of the CareerOS skills analysis interface with various skill metrics displayed." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDR1sHBDcscutJaUwVBdXrQGZ3YS4WogvBs8w0Fbh1NXn4m-cE7zcJpbmz-eXCR0pTQP5ueaLKgWkCekdo7k92G0iIeG53srOsDvpXJYQ-6SuSZ4RkBsMmqjKq9J3CDqMsXatH8cf8NmOgFtJSfbMegkiGoAYdUhq6GZNgKxiUXhoExfnnI6HlukCP695U3F3xes1IKU9XsTU06leRgBy5wPTdSQ1-LGQZJGt9DEuCRekOe2YgX3BQ3QiwRRD3dYE5VpgPQAvxsB7TB"/>
+</div>
+<div class="snap-center shrink-0 w-[80%] rounded-lg overflow-hidden bg-primary/10">
+<img alt="A screenshot of a personalized career roadmap in the CareerOS app, showing steps and milestones." class="w-full object-cover" data-alt="A screenshot of a personalized career roadmap in the CareerOS app, showing steps and milestones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3h8K0a4BbSqyxlItrRhic-JUlaR5P1ua4Y5ASm9z5zvP54nDR0T6SFjaKBX6_27S9_0ktrOt6KNyoWqcoeUOD3lJkxSa5zCbOuO0hTHdlYV7HfPiadvPsffG_4sEVFZi44iX291W4nxHhOEWIWCeFfvnL6xQuC7sWfHhaMLtLLxHW0C75MpvaItn14_hSRHWlnT9Dvawwo-c-C1mOWvlohP4QWMp5fog_O8il9y0mfhRSh3BDKT6hs8Lqv_h09vRZGGv-5-0EUE3h"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Meet the Visionary -->
+<section>
+<h3 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3 pt-5">Meet the Visionary</h3>
+<div class="relative rounded-lg p-6 bg-gradient-to-br from-primary/20 to-primary/10 backdrop-blur-sm shadow-2xl shadow-primary/10">
+<div class="absolute inset-0 rounded-lg bg-primary/5"></div>
+<div class="relative flex items-center gap-5">
+<img alt="A profile picture of Vijay Jangid, the founder of CareerOS." class="size-20 rounded-full object-cover border-2 border-primary/50" data-alt="A profile picture of Vijay Jangid, the founder of CareerOS." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwAHksHZkYojtjUTw1w45Q0v-S-AduKSNGiSgstf2Evxwke8RAvxc67nwH6MbeMivtA4wxZMf_gGjRmB4PM-9lmD0g7c8w0D-8-J7ao5ftX0FKMcyIE-3umQDQCm5j4Dh3W9mDXz5kiwjeleZKcL4nTYqcbndEmUWBMtLpJQoG3WdjdkfOrsYvFGMFLib03oTTP3zC4TYa3rZ2rVtQLy8fM65R23qAi7ewfmHYbeC3DYopkAA4pmYrd9X_uEEK6O7GFHLBKGyxa8uV"/>
+<div class="flex-1">
+<p class="text-lg font-bold text-white">Vijay Jangid</p>
+<p class="text-sm text-primary/80">Founder &amp; CEO</p>
+</div>
+<a class="flex size-10 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20" href="#">
+<svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"></path></svg>
+</a>
+</div>
+</div>
+</section>
+<!-- 5. Tech Stack -->
+<section>
+<h3 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3 pt-5">Powered by Future-Tech</h3>
+<div class="rounded-lg bg-white/5 border border-white/10 p-6 backdrop-blur-lg">
+<div class="grid grid-cols-2 gap-6">
+<div class="flex flex-col items-center justify-center gap-2 rounded bg-white/5 p-4">
+<img alt="ReactJS logo" class="h-10 w-auto" data-alt="ReactJS logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0po0_mKB0csoJvGfhx-4Z73WwZ4Exwwkfb-8ST8tjYI1P2YRda0M9sD901OzAkn3bY1dhuMRhZq3DUZioonMn_GI87ATgwr81dQzfuVAylgoilH5gce0WzynwyiQHkD8UuqHc9JR2hPJnfv-C0g70x0LcyA_K3TAgRJ--W7Zw6gOaCd9Ge1p75ONYCG44CAkBE0m5PuaIsECx0ZFLzKKMmhy52j4oCi6vrmZwvYvSHd8vpjY0IA10WhHrLSynL8KyrbYG4fz8YrMi"/>
+<p class="text-sm text-white/80">React</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-2 rounded bg-white/5 p-4">
+<img alt="Node.js logo" class="h-10 w-auto" data-alt="Node.js logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByRhI_VyEuBlay43AqHY00xzqo6sfRz8xVMip39Kqn2KdGJQ9j2FCuVhGubp0pgXWR92S8lxcEY4md3OlYoRDOcxi8w58EdFdh6Exwkvlv-D0lOgcoinuCyYEBgDTqwDttDyZE4EwpoXZwCJvsWyBSACpousY1VLM0MXZKdLI1uPt76sMBVAiqM-OJ8Kf9URgJ279bIYODLwRi-K6iYCbBABK-s7ivrHQaj9j_uslKiZWOZvYXQLITixRy51aPMYjgaVSdHCiBJYg4"/>
+<p class="text-sm text-white/80">Node.js</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-2 rounded bg-white/5 p-4">
+<img alt="Tailwind CSS logo" class="h-10 w-auto" data-alt="Tailwind CSS logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBawwd_XfMvOisquWm9RBv-K-gFkBOFr-H1PJTvVlrDOgFEK5xiaJZ9DTSdwI7--OArcxdpQerzBLZ6fmwWK-64EPlkFnJqs_oOIloKSR3rIuRAPYElnad46mOMY-eq3ZU6hTr8e4Ze-0Y3dkNuFZBX7hF_5k0SJHTrnRVnSiqt3JDdjvIcQ8Lo-wq2Cd2zZ-XRpsAbEZS7O9lModMm1Ru2Rlp5qTYw0l6yRa059RvXywi_c1BqY3Xp9X2FhFykVhHx-YdtdFpZjNaB"/>
+<p class="text-sm text-white/80">Tailwind CSS</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-2 rounded bg-white/5 p-4">
+<img alt="Google Gemini AI logo" class="h-10 w-auto" data-alt="Google Gemini AI logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADLDZUz_4cmZZUeh6Ln1Ve5aayJMMaZVa57Prrqx4b5w1bBO4WHwkiszx4ctSagWLE1uGpZmFvYRvi2Pin4HwsGDK_mVsSTLyFgyCJRQrzWLvwTMz2egX5YMtVSpRlVXbCfbTSzNirzuQdjYv0eNosUngogYLPd1it0dxwOYJj4m5mJ9v-j-SyOAXUpQPQOODI80TiDOCIJZkPeCzcK8U7Twy0NmeWVuS4z9w6LlanQtadVi3Uqnzpo6bUcVv1C4d-cingsPUd5Qhx"/>
+<p class="text-sm text-white/80">Gemini AI</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Roadmap -->
+<section class="pb-8">
+<h3 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-8 pt-5">Our Roadmap to the Future</h3>
+<div class="relative flex flex-col gap-8 pl-8">
+<!-- Gradient line -->
+<div class="absolute left-3 top-2 bottom-2 w-0.5 bg-gradient-to-b from-primary/50 via-primary to-primary/50"></div>
+<!-- Timeline Item 1 -->
+<div class="relative">
+<div class="absolute -left-5 top-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-background-dark">
+<div class="h-2.5 w-2.5 rounded-full bg-primary ring-2 ring-primary/50"></div>
+</div>
+<h4 class="font-bold text-white">Beta Launch</h4>
+<p class="text-sm text-white/60">Q4 2023</p>
+<p class="mt-1 text-base text-white/80">Successfully launched our initial platform to a closed group of testers.</p>
+</div>
+<!-- Timeline Item 2 -->
+<div class="relative">
+<div class="absolute -left-5 top-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-background-dark">
+<div class="h-2.5 w-2.5 rounded-full bg-primary ring-2 ring-primary/50"></div>
+</div>
+<h4 class="font-bold text-white">Public Release</h4>
+<p class="text-sm text-white/60">Q2 2024</p>
+<p class="mt-1 text-base text-white/80">CareerOS is now available to everyone on iOS and Android.</p>
+</div>
+<!-- Timeline Item 3 -->
+<div class="relative">
+<div class="absolute -left-5 top-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-background-dark">
+<div class="h-2.5 w-2.5 rounded-full bg-white/30"></div>
+</div>
+<h4 class="font-bold text-white/70">AI Mentor Integration</h4>
+<p class="text-sm text-white/40">Q4 2024</p>
+<p class="mt-1 text-base text-white/60">Introducing a conversational AI mentor for real-time career advice.</p>
+</div>
+<!-- Timeline Item 4 -->
+<div class="relative">
+<div class="absolute -left-5 top-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-background-dark">
+<div class="h-2.5 w-2.5 rounded-full bg-white/30"></div>
+</div>
+<h4 class="font-bold text-white/70">Global Rollout</h4>
+<p class="text-sm text-white/40">2025</p>
+<p class="mt-1 text-base text-white/60">Expanding our services and partnerships to key international markets.</p>
+</div>
+</div>
+</section>
+</main>
+</div>
+</body></html>

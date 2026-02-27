@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us - CareerOS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#8c2bee",
+              "background-light": "#f7f6f8",
+              "background-dark": "#191022",
+              "glass": "rgba(255, 255, 255, 0.1)",
+              "success": "#4CAF50",
+              "error": "#F44336",
+            },
+            fontFamily: {
+              "display": ["Space Grotesk", "sans-serif"]
+            },
+            borderRadius: {
+              "DEFAULT": "1rem",
+              "lg": "2rem",
+              "xl": "3rem",
+              "full": "9999px"
+            },
+            boxShadow: {
+              'glow-green': '0 0 8px 2px rgba(76, 175, 80, 0.7)',
+              'glow-red': '0 0 8px 2px rgba(244, 67, 54, 0.7)',
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-[#E0E0E0]">
+<div class="relative flex min-h-screen w-full flex-col items-center overflow-x-hidden p-4">
+<!-- Top App Bar -->
+<header class="flex w-full max-w-lg items-center justify-between pb-4 pt-2">
+<button class="flex h-12 w-12 items-center justify-center rounded-full text-[#E0E0E0] hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<div class="flex items-center gap-2">
+<button class="flex h-12 w-12 items-center justify-center rounded-full text-[#E0E0E0] hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-2xl">translate</span>
+</button>
+<button class="flex h-12 w-12 items-center justify-center rounded-full text-[#E0E0E0] hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-2xl">dark_mode</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="w-full max-w-lg">
+<!-- Headline Text -->
+<h1 class="text-[#61DFFB] text-center text-4xl font-bold leading-tight tracking-tight pt-4 pb-8">
+                Get in Touch
+            </h1>
+<!-- Glassmorphism Card -->
+<div class="w-full rounded-lg bg-glass backdrop-blur-lg border border-white/10 p-6 md:p-8 space-y-6">
+<form class="space-y-6">
+<!-- Name Field -->
+<label class="flex flex-col">
+<p class="text-base font-medium leading-normal pb-2">Name</p>
+<input class="form-input flex w-full resize-none overflow-hidden rounded-DEFAULT text-[#E0E0E0] focus:outline-none focus:ring-2 focus:ring-primary border border-white/20 bg-black/20 h-14 placeholder:text-white/40 p-[15px] text-base font-normal leading-normal transition-shadow" placeholder="Enter your name" value=""/>
+</label>
+<!-- Email Field with Error State -->
+<label class="flex flex-col">
+<p class="text-base font-medium leading-normal pb-2">Email Address</p>
+<input class="form-input flex w-full resize-none overflow-hidden rounded-DEFAULT text-[#E0E0E0] focus:outline-none focus:ring-2 focus:ring-error border border-error bg-black/20 h-14 placeholder:text-white/40 p-[15px] text-base font-normal leading-normal shadow-glow-red transition-shadow" placeholder="Enter your email" value="invalid-email"/>
+</label>
+<!-- Subject Field with Success State -->
+<label class="flex flex-col">
+<p class="text-base font-medium leading-normal pb-2">Subject</p>
+<div class="relative">
+<select class="form-select appearance-none w-full resize-none overflow-hidden rounded-DEFAULT text-[#E0E0E0] focus:outline-none focus:ring-2 focus:ring-success border border-success bg-black/20 h-14 p-[15px] text-base font-normal leading-normal shadow-glow-green transition-shadow">
+<option>General Inquiry</option>
+<option>Technical Support</option>
+<option>Feedback</option>
+<option>Partnership</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-white/60">expand_more</span>
+</div>
+</label>
+<!-- Message Text Area -->
+<label class="flex flex-col">
+<p class="text-base font-medium leading-normal pb-2">Your Message</p>
+<textarea class="form-textarea flex w-full resize-y min-h-[120px] overflow-hidden rounded-DEFAULT text-[#E0E0E0] focus:outline-none focus:ring-2 focus:ring-primary border border-white/20 bg-black/20 placeholder:text-white/40 p-[15px] text-base font-normal leading-normal transition-shadow" placeholder="Tell us how we can help..."></textarea>
+</label>
+<!-- Submit Button -->
+<button class="flex w-full cursor-pointer items-center justify-center rounded-DEFAULT h-14 bg-gradient-to-r from-[#4A6CFB] to-[#9B56F8] text-white gap-2 text-lg font-bold leading-normal tracking-wide transition-transform hover:scale-[1.02] active:scale-[0.98]" type="submit">
+                        Submit
+                    </button>
+</form>
+</div>
+<!-- FAQ Section -->
+<div class="py-12">
+<h2 class="text-2xl font-bold text-[#61DFFB] text-center mb-8">Frequently Asked Questions</h2>
+<div class="space-y-4">
+<!-- Accordion Item 1 -->
+<details class="group rounded-lg bg-glass border border-white/10 p-4 transition-all duration-300 open:bg-primary/20">
+<summary class="flex cursor-pointer list-none items-center justify-between font-medium">
+<span class="text-lg">How does CareerOS work?</span>
+<span class="transition group-open:rotate-45">
+<span class="material-symbols-outlined">add</span>
+</span>
+</summary>
+<div class="mt-4 text-white/80">
+                            CareerOS uses advanced AI to analyze your skills, interests, and market trends to provide personalized career path recommendations and guidance.
+                        </div>
+</details>
+<!-- Accordion Item 2 -->
+<details class="group rounded-lg bg-glass border border-white/10 p-4 transition-all duration-300 open:bg-primary/20">
+<summary class="flex cursor-pointer list-none items-center justify-between font-medium">
+<span class="text-lg">Is my data secure?</span>
+<span class="transition group-open:rotate-45">
+<span class="material-symbols-outlined">add</span>
+</span>
+</summary>
+<div class="mt-4 text-white/80">
+                            Absolutely. We prioritize your privacy with end-to-end encryption and adhere to the strictest data protection standards to ensure your information is always safe.
+                        </div>
+</details>
+<!-- Accordion Item 3 -->
+<details class="group rounded-lg bg-glass border border-white/10 p-4 transition-all duration-300 open:bg-primary/20">
+<summary class="flex cursor-pointer list-none items-center justify-between font-medium">
+<span class="text-lg">How can I reset my password?</span>
+<span class="transition group-open:rotate-45">
+<span class="material-symbols-outlined">add</span>
+</span>
+</summary>
+<div class="mt-4 text-white/80">
+                            You can reset your password by clicking the "Forgot Password" link on the login screen and following the instructions sent to your registered email address.
+                        </div>
+</details>
+</div>
+</div>
+<!-- Footer -->
+<footer class="w-full max-w-lg border-t border-white/10 pt-8 pb-4 text-center">
+<div class="flex justify-center items-center gap-4 text-sm text-white/80 mb-6">
+<span class="material-symbols-outlined text-xl">mail</span>
+<a class="hover:text-primary" href="mailto:support@careeros.ai">support@careeros.ai</a>
+</div>
+<div class="flex justify-center items-center gap-6">
+<a class="text-white/60 hover:text-white transition-colors" data-alt="LinkedIn social media icon" href="#">
+<!-- Placeholder for LinkedIn icon -->
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+<a class="text-white/60 hover:text-white transition-colors" data-alt="Twitter social media icon" href="#">
+<!-- Placeholder for Twitter icon -->
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.223.085 4.93 4.93 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"></path></svg>
+</a>
+<a class="text-white/60 hover:text-white transition-colors" data-alt="Instagram social media icon" href="#">
+<!-- Placeholder for Instagram icon -->
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.012-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.048-1.024-.06-1.378-.06-3.808s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 016.08 2.525c.636-.247 1.363-.416 2.427-.465C9.53 2.013 9.884 2 12.315 2zm-1.04 11.838a3.75 3.75 0 107.5 0 3.75 3.75 0 00-7.5 0z" fill-rule="evenodd"></path><path d="M16.92 7.5a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0z"></path></svg>
+</a>
+</div>
+</footer>
+</main>
+</div>
+</body></html>

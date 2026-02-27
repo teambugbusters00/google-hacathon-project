@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CareerOS Assessment</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24;
+            font-size: 24px;
+        }
+        .glowing-button {
+            box-shadow: 0 0 5px theme('colors.primary'), 0 0 10px theme('colors.primary / 0.5');
+        }
+        .neon-text {
+            text-shadow: 0 0 5px theme('colors.primary');
+        }
+        .progress-gradient {
+            background-image: linear-gradient(to right, #00FFFF, #9D00FF);
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#9D00FF",
+              "background-light": "#f7f6f8",
+              "background-dark": "#121212",
+              "accent-cyan": "#00FFFF",
+              "accent-magenta": "#FF00FF"
+            },
+            fontFamily: {
+              "display": ["Space Grotesk", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-white">close</span>
+</div>
+<h1 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Career Assessment</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 bg-transparent text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-white">shield</span>
+</button>
+</div>
+</header>
+<main class="flex flex-col flex-grow p-4 gap-6">
+<!-- ProgressBar -->
+<div class="flex flex-col gap-3">
+<div class="flex gap-6 justify-between items-center">
+<p class="text-accent-cyan text-base font-medium leading-normal neon-text">Step 1 of 5</p>
+<div class="flex items-center gap-2">
+<p class="text-accent-cyan text-sm font-normal leading-normal">+10 XP</p>
+<span class="material-symbols-outlined text-accent-cyan text-lg">spark</span>
+</div>
+</div>
+<div class="rounded-full bg-[#191022]"><div class="h-2 rounded-full progress-gradient" style="width: 20%;"></div></div>
+</div>
+<!-- Accordions (XP Panel) -->
+<div class="flex flex-col gap-3">
+<details class="flex flex-col rounded-lg border border-[#473b54] bg-[#191022] px-[15px] py-[7px] group">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-2">
+<p class="text-white text-sm font-medium leading-normal">Level 3: Explorer (150/400 XP)</p>
+<span class="material-symbols-outlined text-white group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="text-[#B0B0B0] text-sm font-normal leading-normal pb-2">Next Unlock: Career Match Insights</p>
+</details>
+</div>
+<!-- Card -->
+<div class="flex flex-col items-stretch justify-start rounded-xl bg-[#191022] border border-[#473b54]">
+<div class="w-full bg-center bg-no-repeat aspect-[2/1] bg-cover rounded-t-xl" data-alt="Stylized illustration of a person choosing between two paths, one analytical and one creative" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB0i-eEBHOB-pAZgJ1lUKoPOCjlXt9HOQTonZh6PY5o3CbqOahVGRChxVqJEnVpzIvcQPjsAAQEmSlv35Q0fc4pOre7DS-y4hYL0ul_yoNI8d5d7Tdluecv69mTr0hJkSluPGiqWxLN92frToHxTKaHMPnTdRYbmNwFrN3kNGMJnirmoHAdTIja8OEAsFKhS712ZiW2JyBuRWpnZWju8tZDNXTNVaNPpD9lPBJ14fpUSptNg5Y2fP6t_yqdSBmLWEDAWCzgtBvBo79c");'></div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4">
+<p class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Which activity energizes you the most?</p>
+<p class="text-[#B0B0B0] text-base font-normal leading-normal">Select the option that best describes your passion.</p>
+</div>
+</div>
+<!-- RadioList -->
+<div class="flex flex-col gap-3">
+<label class="flex items-center gap-4 rounded-lg border border-solid border-[#473b54] p-[15px] flex-row-reverse has-[:checked]:border-primary has-[:checked]:bg-primary/20 has-[:checked]:shadow-[0_0_10px_theme(colors.primary/0.5)] transition-all">
+<input class="h-5 w-5 border-2 border-[#473b54] bg-transparent text-transparent rounded-full checked:bg-primary checked:border-primary focus:outline-none focus:ring-0 focus:ring-offset-0" name="quiz-option" type="radio"/>
+<div class="flex grow flex-col"><p class="text-white text-sm font-medium leading-normal">Solving complex problems</p></div>
+</label>
+<label class="flex items-center gap-4 rounded-lg border border-solid border-[#473b54] p-[15px] flex-row-reverse has-[:checked]:border-primary has-[:checked]:bg-primary/20 has-[:checked]:shadow-[0_0_10px_theme(colors.primary/0.5)] transition-all">
+<input class="h-5 w-5 border-2 border-[#473b54] bg-transparent text-transparent rounded-full checked:bg-primary checked:border-primary focus:outline-none focus:ring-0 focus:ring-offset-0" name="quiz-option" type="radio"/>
+<div class="flex grow flex-col"><p class="text-white text-sm font-medium leading-normal">Creating something new</p></div>
+</label>
+<label class="flex items-center gap-4 rounded-lg border border-solid border-[#473b54] p-[15px] flex-row-reverse has-[:checked]:border-primary has-[:checked]:bg-primary/20 has-[:checked]:shadow-[0_0_10px_theme(colors.primary/0.5)] transition-all">
+<input checked="" class="h-5 w-5 border-2 border-[#473b54] bg-transparent text-transparent rounded-full checked:bg-primary checked:border-primary focus:outline-none focus:ring-0 focus:ring-offset-0" name="quiz-option" type="radio"/>
+<div class="flex grow flex-col"><p class="text-white text-sm font-medium leading-normal">Collaborating with a team</p></div>
+</label>
+</div>
+</main>
+<!-- Bottom Nav -->
+<footer class="sticky bottom-0 bg-background-dark/80 backdrop-blur-sm p-4 mt-auto">
+<div class="flex items-center justify-between gap-4">
+<button class="flex-1 flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 bg-transparent border border-[#473b54] text-white gap-2 text-base font-bold leading-normal tracking-[0.015em]">Back</button>
+<button class="flex-1 flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 bg-primary text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] glowing-button">Next</button>
+</div>
+</footer>
+</div>
+</body></html>

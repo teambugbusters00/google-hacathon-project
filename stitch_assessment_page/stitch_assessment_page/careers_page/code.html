@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CareerOS - Discover Opportunities</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#8c2bee",
+            "background-light": "#f7f6f8",
+            "background-dark": "#191022",
+          },
+          fontFamily: {
+            "display": ["Space Grotesk"]
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL'0, 'wght'400, 'GRAD'0, 'opsz'24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4">
+<div class="flex size-12 shrink-0 items-center justify-start text-zinc-900 dark:text-white">
+<span class="material-symbols-outlined text-3xl">widgets</span>
+</div>
+<h1 class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-zinc-900 dark:text-white">Discover Opportunities</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 bg-transparent text-zinc-900 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-2xl">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 px-4">
+<!-- Search Bar -->
+<div class="py-3">
+<label class="flex flex-col min-w-40 h-14 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-full h-full shadow-sm">
+<div class="text-primary flex bg-white dark:bg-zinc-800 items-center justify-center pl-5 rounded-l-full">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-full text-zinc-900 dark:text-white focus:outline-0 focus:ring-0 border-none bg-white dark:bg-zinc-800 h-full placeholder:text-zinc-500 dark:placeholder:text-zinc-400 px-4 text-base font-normal leading-normal" placeholder="Search roles or industries..." value=""/>
+</div>
+</label>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-3 py-3 overflow-x-auto">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-5 pr-5 text-white shadow-md">
+<p class="text-sm font-medium leading-normal">Technology</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-zinc-800 pl-5 pr-5 text-zinc-900 dark:text-white">
+<p class="text-sm font-medium leading-normal">Design</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-zinc-800 pl-5 pr-5 text-zinc-900 dark:text-white">
+<p class="text-sm font-medium leading-normal">Marketing</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-zinc-800 pl-5 pr-5 text-zinc-900 dark:text-white">
+<p class="text-sm font-medium leading-normal">Finance</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-zinc-800 pl-5 pr-5 text-zinc-900 dark:text-white">
+<p class="text-sm font-medium leading-normal">Healthcare</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-zinc-800 pl-5 pr-5 text-zinc-900 dark:text-white">
+<p class="text-sm font-medium leading-normal">Remote</p>
+</button>
+</div>
+<!-- Job Cards Grid -->
+<div class="grid grid-cols-2 gap-4 pt-4 pb-24">
+<!-- Card 1 -->
+<div class="flex cursor-pointer flex-col gap-3 rounded-lg bg-white dark:bg-zinc-800/50 p-3 shadow-sm hover:shadow-primary/20 hover:shadow-lg">
+<div class="flex items-center gap-3">
+<img class="h-10 w-10 rounded-full object-cover" data-alt="A purple and blue abstract logo for Nexus Corp" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzA6A81czUSj7ZFjwthd5PRehzFleVAjh1IwBtsfoEjy9UcgIrw5TmCwUR4CNPq5o6R3cOK44joHQ9rXxTbdY-TDhjX-gmXlCTvl0clc7MuV7NnjYcI-RdwBHssZ9K44iyNOjWdtDnTeuLWeryAZCl8z0VZQ1HGCOpus3RnaaDJ3b_20R3lC3Qzkc_xbfnRZDC66bQ15XuW9zTDjGwLmZLXzbfTAaFkrD0SMErivQ32dxHd6DUQOXtzo_HMH0TfbhEUfhm4ZMcJeos"/>
+<p class="text-xs font-bold uppercase text-primary">Best Match</p>
+</div>
+<div>
+<p class="text-base font-bold leading-tight text-zinc-900 dark:text-white">Senior Product Designer</p>
+<p class="text-sm font-normal text-zinc-500 dark:text-zinc-400">Nexus Corp • Mars City</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<div class="rounded-full bg-primary/20 px-3 py-1">
+<p class="text-xs font-medium text-primary">UI/UX</p>
+</div>
+<div class="rounded-full bg-primary/20 px-3 py-1">
+<p class="text-xs font-medium text-primary">Figma</p>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex cursor-pointer flex-col gap-3 rounded-lg bg-white dark:bg-zinc-800/50 p-3 shadow-sm hover:shadow-primary/20 hover:shadow-lg">
+<div class="flex items-center gap-3">
+<img class="h-10 w-10 rounded-full object-cover" data-alt="A stylized letter S logo for Stellar AI" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEsQpL07OUv8ullu-7RSbwD6YjSEVJZoWL_s45CB-TWpyEdDTgJ1gD352HmhV6Gt51-e8eET0uUUS7HnFTgnVgN5adO5f7lc0zgs_XAu6TngFaAvMwsD4MVcZx4csumEVyZlp6J4xZkBwrhJ4mjKKgQSq6K_zXYQW1Kp8joS1u2uYSZ898WnMXyejp6HWLyITgZlhpIfNQ_MHgcPDhAkl5AlvdCKau1SnsNrqeDbXuo5yMZ7SdngushRSapCcmhTy6ndGvlUbh331U"/>
+<p class="text-xs font-bold uppercase text-amber-500">In Demand</p>
+</div>
+<div>
+<p class="text-base font-bold leading-tight text-zinc-900 dark:text-white">AI Research Scientist</p>
+<p class="text-sm font-normal text-zinc-500 dark:text-zinc-400">Stellar AI • Remote</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<div class="rounded-full bg-amber-500/20 px-3 py-1">
+<p class="text-xs font-medium text-amber-500">Python</p>
+</div>
+<div class="rounded-full bg-amber-500/20 px-3 py-1">
+<p class="text-xs font-medium text-amber-500">ML</p>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex cursor-pointer flex-col gap-3 rounded-lg bg-white dark:bg-zinc-800/50 p-3 shadow-sm hover:shadow-primary/20 hover:shadow-lg">
+<div class="flex items-center gap-3">
+<img class="h-10 w-10 rounded-full object-cover" data-alt="Geometric shape logo for Innovate Inc" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmNwTPSPSiJu5eOtp9byQsV-PSsUixBahci4jZGcwNkyeN9d5YnhljLuylstKUSeqNaLGmBZ0w92VmXwMc1qfwbCVJ0Dx4ZGIYSSuux1EAOIGEdK5yuj-CXvjwkblJhunlEJZ5Tapz5HjtntZP_tybJoAWsOiJUmp3bz9A66uF0ly_uD3Bdd_VWsXzevQx4sxs_NhwwR-qmQt3Reun62NXTtzFOz8ebnGhE3GjIg3Wp0wkR3sVIrI9fQmyK8OGSzEiRK-UVhCgUhIE"/>
+<p class="text-xs font-bold uppercase text-sky-500">New</p>
+</div>
+<div>
+<p class="text-base font-bold leading-tight text-zinc-900 dark:text-white">Frontend Developer</p>
+<p class="text-sm font-normal text-zinc-500 dark:text-zinc-400">Innovate Inc • Neo Tokyo</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<div class="rounded-full bg-sky-500/20 px-3 py-1">
+<p class="text-xs font-medium text-sky-500">React</p>
+</div>
+<div class="rounded-full bg-sky-500/20 px-3 py-1">
+<p class="text-xs font-medium text-sky-500">Next.js</p>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="flex cursor-pointer flex-col gap-3 rounded-lg bg-white dark:bg-zinc-800/50 p-3 shadow-sm hover:shadow-primary/20 hover:shadow-lg">
+<div class="flex items-center gap-3">
+<img class="h-10 w-10 rounded-full object-cover" data-alt="A modern, clean logo for QuantumLeap" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGPH3mNTN1lRnjkendpVfwd8aRsqxvCpAlo16CJ1A7Js4qUWzbRvqlHT6fsBI-MLGqDRlUQPqbIxstni5gHrdYATjLMdkkQ6UhKWkKvXCOW5mZoii6CamvSxkoaZPocWAtZnl5tDRIwz4CV4i8uSfcegoam1HUQKxglZ8hIeHM88QkD1t6ouYF9RbEFR2P5VNiXvELJf7dKW6faGujrjLOUXMJ_D8_dPSMBta83GpFt84Um0GtkyhaLf0pED4tLXzrpNBaJpDPb0yb"/>
+<p class="text-xs font-bold uppercase text-primary">Best Match</p>
+</div>
+<div>
+<p class="text-base font-bold leading-tight text-zinc-900 dark:text-white">Marketing Lead</p>
+<p class="text-sm font-normal text-zinc-500 dark:text-zinc-400">QuantumLeap • London</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<div class="rounded-full bg-primary/20 px-3 py-1">
+<p class="text-xs font-medium text-primary">SEO</p>
+</div>
+<div class="rounded-full bg-primary/20 px-3 py-1">
+<p class="text-xs font-medium text-primary">Content</p>
+</div>
+</div>
+</div>
+<!-- Skeleton Loaders -->
+<div class="flex animate-pulse flex-col gap-3 rounded-lg bg-zinc-200 dark:bg-zinc-800/50 p-3">
+<div class="flex items-center gap-3">
+<div class="h-10 w-10 rounded-full bg-zinc-300 dark:bg-zinc-700"></div>
+<div class="h-4 w-20 rounded bg-zinc-300 dark:bg-zinc-700"></div>
+</div>
+<div>
+<div class="h-5 w-3/4 rounded bg-zinc-300 dark:bg-zinc-700"></div>
+<div class="mt-2 h-4 w-1/2 rounded bg-zinc-300 dark:bg-zinc-700"></div>
+</div>
+<div class="flex flex-wrap gap-2">
+<div class="h-6 w-14 rounded-full bg-zinc-300 dark:bg-zinc-700"></div>
+<div class="h-6 w-16 rounded-full bg-zinc-300 dark:bg-zinc-700"></div>
+</div>
+</div>
+<div class="flex animate-pulse flex-col gap-3 rounded-lg bg-zinc-200 dark:bg-zinc-800/50 p-3">
+<div class="flex items-center gap-3">
+<div class="h-10 w-10 rounded-full bg-zinc-300 dark:bg-zinc-700"></div>
+<div class="h-4 w-20 rounded bg-zinc-300 dark:bg-zinc-700"></div>
+</div>
+<div>
+<div class="h-5 w-3/4 rounded bg-zinc-300 dark:bg-zinc-700"></div>
+<div class="mt-2 h-4 w-1/2 rounded bg-zinc-300 dark:bg-zinc-700"></div>
+</div>
+<div class="flex flex-wrap gap-2">
+<div class="h-6 w-14 rounded-full bg-zinc-300 dark:bg-zinc-700"></div>
+<div class="h-6 w-16 rounded-full bg-zinc-300 dark:bg-zinc-700"></div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 border-t border-zinc-200 dark:border-zinc-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex justify-around px-2 py-2">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<span class="material-symbols-outlined text-2xl">home</span>
+<p class="text-xs font-medium tracking-[0.015em]">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-primary" href="#">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">search</span>
+<p class="text-xs font-medium tracking-[0.015em]">Discover</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<span class="material-symbols-outlined text-2xl">auto_awesome</span>
+<p class="text-xs font-medium tracking-[0.015em]">AI Coach</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<span class="material-symbols-outlined text-2xl">person</span>
+<p class="text-xs font-medium tracking-[0.015em]">Profile</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<span class="material-symbols-outlined text-2xl">settings</span>
+<p class="text-xs font-medium tracking-[0.015em]">Settings</p>
+</a>
+</div>
+</nav>
+</div>
+</body></html>
